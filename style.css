@@ -1,0 +1,50 @@
+html, body {
+  margin: 0;
+  padding: 0 16px;
+}
+
+h1 {
+  color: black;
+  text-decoration: underline;
+  text-align: center;
+}
+
+h2 {
+  color: red;
+}
+
+strong {
+  background-color: lightgrey;
+  color: white;
+}
+
+p {
+  background-color: white;
+  color: black;
+  font-family: monospace, sans-serif;
+  font-size: 18px;
+}
+
+/* The period tells CSS to look for a class attribute, not an HTML tag */
+.chill {
+  background-color: yellow;
+  color: red;
+  font-weight: bold;
+  border: 2px dashed orange;
+}
+
+.my-work {
+  list-style: none;
+  padding: 0;
+}
+
+.work-card {
+  border: 1px solid lightgrey;
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-bottom: 16px;
+}
+
+canvas {
+  display: block;
+}
